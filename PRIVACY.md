@@ -10,7 +10,7 @@ This processing happens in Chrome. Nightfall does not record your browsing histo
 
 ## What Nightfall saves
 
-Chrome’s local extension storage holds your on/off setting, palette, and any site exceptions you choose. Each exception stores a hostname and its selected mode. Nightfall does not sync these settings through its own service.
+Chrome’s local extension storage holds your on/off setting, daily schedule, temporary override, palette, and any site exceptions you choose. Each exception stores a hostname and its selected mode. Nightfall does not sync these settings through its own service.
 
 ## Network requests and sharing
 
@@ -20,7 +20,7 @@ Nightfall limits its use of information to providing the color settings you choo
 
 ## Your choices
 
-Select **Original** to stop changing a site’s colors. Select **Auto** or reset an entry in **Site exceptions** to remove the saved hostname. The main switch pauses the extension while retaining your settings. Uninstalling Nightfall removes its local extension storage.
+Select **Original** to stop changing a site’s colors. Select **Auto** or reset an entry in **Site exceptions** to remove the saved hostname. The main switch pauses or resumes the extension. With scheduling enabled, this override lasts until the next scheduled change. Uninstalling Nightfall removes its local extension storage.
 
 ## Contact
 
